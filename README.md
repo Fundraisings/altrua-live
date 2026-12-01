@@ -24,3 +24,4 @@ Esta versión contiene textos y experiencias demostrativas. No hay transmisiones
 4. Biblioteca audiovisual con permisos de acceso.
 5. Pagos, entradas y control de acceso.
 6. Panel administrativo.
+Despliegue inicial de ALTRUA LIVE.
